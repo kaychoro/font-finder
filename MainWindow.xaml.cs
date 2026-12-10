@@ -17,6 +17,8 @@ public class FontItem : INotifyPropertyChanged
     public string Name { get; init; } = "";
     public FontFamily Family { get; init; } = new();
     public string AutomaticTags { get; init; } = "";
+    public DateTime? FontDateUtc { get; set; }
+    public bool HasFontDate => FontDateUtc.HasValue;
     private bool favorite;
     private string tags = "";
     public bool Favorite { get => favorite; set { favorite = value; Changed(nameof(Favorite)); Changed(nameof(Star)); } }
@@ -38,6 +40,8 @@ public partial class MainWindow : Window, INotifyPropertyChanged
     private readonly DispatcherTimer saveTimer = new() { Interval = TimeSpan.FromMilliseconds(600) };
     private readonly DispatcherTimer filterTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
     private bool loading = true;
+    private bool nameSortClicked, nameDescending, recentSort, recentOldestFirst, datesLoaded, datesLoading;
+    private Task? dateLoadingTask;
     private FontItem? selectedFont;
     private SymbolWindow? symbolWindow;
     private const string AlphabetPreview = "ABCDEFGHIJKLMNOPQRSTUVWXYZ\nabcdefghijklmnopqrstuvwxyz\n0123456789 !@#$%^&*()_+-=[]{};:\u0027\",.<>/?\\|`~";
@@ -65,7 +69,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         view = CollectionViewSource.GetDefaultView(fonts); view.Filter = MatchFont; FontList.ItemsSource = view;
         saveTimer.Tick += (_, _) => { saveTimer.Stop(); Save(); };
         filterTimer.Tick += (_, _) => { filterTimer.Stop(); RefreshFilter(); };
-        loading = false; UpdateCount();
+        loading = false; UpdateSortButtons(); UpdateCount();
     }
     private bool MatchFont(object obj)
     {
@@ -73,6 +77,76 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         if (FavoritesOnly.IsChecked == true && !item.Favorite) return false;
         var query = SearchBox.Text.Trim();
         return query.Length == 0 || FontClassifier.Matches(query, item.Name, item.Tags, item.AutomaticTags);
+    }
+    private void SortByName(object sender, RoutedEventArgs e)
+    {
+        if (recentSort || !nameSortClicked) nameDescending = false;
+        else nameDescending = !nameDescending;
+        nameSortClicked = true;
+        recentSort = false;
+        ApplySort();
+    }
+    private async void SortByRecent(object sender, RoutedEventArgs e)
+    {
+        recentOldestFirst = recentSort && !recentOldestFirst;
+        recentSort = true;
+        nameSortClicked = false;
+        ApplySort();
+        if (!datesLoaded)
+        {
+            dateLoadingTask ??= LoadFontDatesAsync();
+            await dateLoadingTask;
+        }
+    }
+    private async Task LoadFontDatesAsync()
+    {
+        datesLoading = true;
+        UpdateSortButtons();
+        try
+        {
+            var dates = await Task.Run(FontDates.ReadInstalledFontDates);
+            foreach (var font in fonts)
+                font.FontDateUtc = dates.TryGetValue(font.Name, out var date) ? date : null;
+            datesLoaded = true;
+            if (recentSort) ApplySort();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show("Could not read font file dates. Fonts will be sorted by name.\n\n" + ex.Message, "Font Finder", MessageBoxButton.OK, MessageBoxImage.Warning);
+            recentSort = false;
+            nameDescending = false;
+            ApplySort();
+        }
+        finally
+        {
+            dateLoadingTask = null;
+            datesLoading = false;
+            UpdateSortButtons();
+        }
+    }
+    private void ApplySort()
+    {
+        if (view == null) return;
+        using (view.DeferRefresh())
+        {
+            view.SortDescriptions.Clear();
+            if (recentSort && datesLoaded)
+            {
+                // Missing dates remain at the end in both directions.
+                view.SortDescriptions.Add(new SortDescription(nameof(FontItem.HasFontDate), ListSortDirection.Descending));
+                view.SortDescriptions.Add(new SortDescription(nameof(FontItem.FontDateUtc), recentOldestFirst ? ListSortDirection.Ascending : ListSortDirection.Descending));
+            }
+            view.SortDescriptions.Add(new SortDescription(nameof(FontItem.Name), (recentSort ? recentOldestFirst : nameDescending) ? ListSortDirection.Descending : ListSortDirection.Ascending));
+        }
+        UpdateSortButtons();
+    }
+    private void UpdateSortButtons()
+    {
+        if (NameSortButton == null || RecentSortButton == null) return;
+        NameSortButton.Content = "Name " + (nameDescending && !recentSort ? "↓" : "↑");
+        RecentSortButton.Content = "Recently added " + (recentOldestFirst && recentSort ? "↑" : "↓") + (datesLoading ? " (loading…)" : "");
+        NameSortButton.Background = (Brush)new BrushConverter().ConvertFromString(recentSort ? "White" : "#E8E2FA")!;
+        RecentSortButton.Background = (Brush)new BrushConverter().ConvertFromString(recentSort ? "#E8E2FA" : "White")!;
     }
     private void RefreshFilter() { view?.Refresh(); UpdateCount(); }
     private void UpdateCount() { if (CountText != null && view != null) CountText.Text = $"{view.Cast<object>().Count()} of {fonts.Count} fonts"; }

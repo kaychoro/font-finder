@@ -1,6 +1,6 @@
 # Font Finder
 
-Font Finder is a fast native Windows app for browsing installed fonts. Preview a phrase or an alphabet sample in each font, star favorites, and add searchable categories. Suggested categories are based on recognizable font names and known typefaces; they are not AI or visual classifications.
+Font Finder is a fast native Windows app for browsing installed fonts. Preview a phrase or an alphabet sample in each font, star favorites, and add searchable categories. Suggested categories are based on recognizable font names and known typefaces; they are not AI or visual classifications. Sort fonts by name or by the font file’s modified date, and click the active sort button to reverse its direction. File dates are an approximation and may not match the installation date; when the modified date is unavailable, the creation date is used.
 
 Download the latest Windows installer from the [releases page](https://github.com/kaychoro/font-finder/releases). The installer is currently unsigned, so Windows may display a warning. It runs on 64-bit Windows and includes the .NET runtime. Newer versions upgrade earlier installs.
 
