@@ -1,0 +1,14 @@
+# Build output and locally installed tools
+bin/
+obj/
+.tools/
+.wix4/
+.vs/
+installer/publish*/
+installer/*.msi
+installer/*.wixpdb
+installer/*.log
+installer/.wix/
+mapping-source.pdf
+__pycache__/
+*.user

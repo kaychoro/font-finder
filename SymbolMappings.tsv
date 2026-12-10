@@ -1,0 +1,866 @@
+0	33	128375	spider
+0	34	128376	spider web
+0	35	128370	no piracy
+0	36	128374	dark sunglasses
+0	37	127942	trophy
+0	38	127894	military medal
+0	39	128391	linked paperclips
+0	40	128488	left speech bubble
+0	41	128489	right speech bubble
+0	42	128496	mood bubble
+0	43	128497	lightning mood bubble
+0	44	127798	hot pepper
+0	45	127895	reminder ribbon
+0	46	128638	checker board
+0	47	128636	very heavy solidus
+0	48	128469	minimize
+0	49	128470	maximize
+0	50	128471	overlap
+0	51	9204	black medium left-pointing triangle
+0	52	9205	black medium right-pointing triangle
+0	53	9206	black medium up-pointing triangle
+0	54	9207	black medium down-pointing triangle
+0	55	9194	black left-pointing double triangle
+0	56	9193	black right-pointing double triangle
+0	57	9198	black left-pointing double triangle with vertical bar
+0	58	9197	black right-pointing double triangle with vertical bar
+0	59	9208	double vertical bar
+0	60	9209	black square for stop
+0	61	9210	black circle for record
+0	62	128474	increase font size symbol
+0	63	128499	ballot box with ballot
+0	64	128736	hammer and wrench
+0	65	127959	building construction
+0	66	127960	house buildings
+0	67	127961	cityscape
+0	68	127962	derelict house building
+0	69	127964	desert
+0	70	127981	factory
+0	71	127963	classical building
+0	72	127968	house building
+0	73	127958	beach with umbrella
+0	74	127965	desert island
+0	75	128739	motorway
+0	76	128269	left-pointing magnifying glass
+0	77	127956	snow capped mountain
+0	78	128065	eye
+0	79	128066	ear
+0	80	127966	national park
+0	81	127957	camping
+0	82	128740	railway track
+0	83	127967	stadium
+0	84	128755	passenger ship
+0	85	128364	bullhorn with sound waves
+0	86	128363	bullhorn
+0	87	128360	right speaker
+0	88	128264	speaker
+0	89	127892	heart with tip on the left
+0	90	127893	bouquet of flowers
+0	91	128492	left thought bubble
+0	92	128637	very heavy reverse solidus
+0	93	128493	right thought bubble
+0	94	128490	two speech bubbles
+0	95	128491	three speech bubbles
+0	96	11156	four corner arrows circling anticlockwise
+0	97	10004	heavy check mark
+0	98	128690	bicycle
+0	99	11036	white large square
+0	100	128737	shield
+0	101	128230	package
+0	102	128753	oncoming fire engine
+0	103	11035	black large square
+0	104	128657	ambulance
+0	105	128712	circled information source
+0	106	128745	small airplane
+0	107	128752	satellite
+0	108	128968	reverse light four pointed pinwheel star
+0	109	128372	man in business suit levitating
+0	110	11044	black large circle
+0	111	128741	motor boat
+0	112	128660	oncoming police car
+0	113	128472	clockwise right and left semicircle arrows
+0	114	128473	cancellation x
+0	115	10067	black question mark ornament
+0	116	128754	diesel locomotive
+0	117	128647	metro
+0	118	128653	oncoming bus
+0	119	9971	flag in hole
+0	120	10680	circled reverse solidus
+0	121	8854	circled minus
+0	122	128685	no smoking symbol
+0	123	128494	left anger bubble
+0	124	9168	vertical line extension
+0	125	128495	right anger bubble
+0	126	128498	lightning mood
+0	128	128697	mens symbol
+0	129	128698	womens symbol
+0	130	128713	boys symbol
+0	131	128714	girls symbol
+0	132	128700	baby symbol
+0	133	128125	extraterrestrial alien
+0	134	127947	weight lifter
+0	135	9975	skier
+0	136	127938	snowboarder
+0	137	127948	golfer
+0	138	127946	swimmer
+0	139	127940	surfer
+0	140	127949	racing motorcycle
+0	141	127950	racing car
+0	142	128664	oncoming automobile
+0	143	128480	stock chart
+0	144	128738	oil drum
+0	145	128176	money bag
+0	146	127991	label
+0	147	128179	credit card
+0	148	128106	family
+0	149	128481	dagger knife
+0	150	128482	lips
+0	151	128483	speaking head in silhouette
+0	152	10031	pinwheel star
+0	153	128388	envelope with lightning
+0	154	128389	flying envelope
+0	155	128387	stamped envelope
+0	156	128390	pen over stamped envelope
+0	157	128441	document with text
+0	158	128442	document with text and picture
+0	159	128443	document with picture
+0	160	128373	sleuth or spy
+0	161	128368	mantelpiece clock
+0	162	128445	frame with tiles
+0	163	128446	frame with an x
+0	164	128203	clipboard
+0	165	128466	spiral note pad
+0	166	128467	spiral calendar pad
+0	167	128366	book
+0	168	128218	books
+0	169	128478	rolled-up newspaper
+0	170	128479	page with circled text
+0	171	128451	card file box
+0	172	128450	card index dividers
+0	173	128444	frame with picture
+0	174	127917	performing arts
+0	175	127900	beamed ascending musical notes
+0	176	127896	musical keyboard with jacks
+0	177	127897	studio microphone
+0	178	127911	headphone
+0	179	128191	optical disc
+0	180	127902	film frames
+0	181	128247	camera
+0	182	127903	admission tickets
+0	183	127916	clapper board
+0	184	128253	film projector
+0	185	128249	video camera
+0	186	128254	portable stereo
+0	187	128251	radio
+0	188	127898	level slider
+0	189	127899	control knobs
+0	190	128250	television
+0	191	128187	personal computer
+0	192	128421	desktop computer
+0	193	128422	keyboard and mouse
+0	194	128423	three networked computers
+0	195	128377	joystick
+0	196	127918	video game
+0	197	128379	left hand telephone receiver
+0	198	128380	telephone receiver with page
+0	199	128223	pager
+0	200	128385	clamshell mobile phone
+0	201	128384	telephone on top of modem
+0	202	128424	printer
+0	203	128425	pocket calculator
+0	204	128447	black folder
+0	205	128426	black hard shell floppy disk
+0	206	128476	compression
+0	207	128274	lock
+0	208	128275	open lock
+0	209	128477	old key
+0	210	128229	inbox tray
+0	211	128228	outbox tray
+0	212	128371	hole
+0	213	127779	white sun
+0	214	127780	white sun with small cloud
+0	215	127781	white sun behind cloud
+0	216	127782	white sun behind cloud with rain
+0	217	9729	cloud
+0	218	127784	cloud with snow
+0	219	127783	cloud with rain
+0	220	127785	cloud with lightning
+0	221	127786	cloud with tornado
+0	222	127788	wind blowing face
+0	223	127787	fog
+0	224	127772	last quarter moon with face
+0	225	127777	thermometer
+0	226	128715	couch and lamp
+0	227	128719	bed
+0	228	127869	fork and knife with plate
+0	229	127864	cocktail glass
+0	230	128718	bellhop bell
+0	231	128717	shopping bags
+0	232	9413	circled latin capital letter p
+0	233	9855	wheelchair symbol
+0	234	128710	triangle with rounded corners
+0	235	128392	black pushpin
+0	236	127891	graduation cap
+0	237	128484	three rays above
+0	238	128485	three rays below
+0	239	128486	three rays left
+0	240	128487	three rays right
+0	241	128746	northeast-pointing airplane
+0	242	128063	chipmunk
+0	243	128038	bird
+0	244	128031	fish
+0	245	128021	dog
+0	246	128008	cat
+0	247	128620	leftwards rocket
+0	248	128622	rightwards rocket
+0	249	128621	upwards rocket
+0	250	128623	downwards rocket
+0	251	128506	world map
+0	252	127757	earth globe europe-africa
+0	253	127759	earth globe asia-australia
+0	254	127758	earth globe americas
+0	255	128330	dove of peace
+1	33	128393	lower left pencil
+1	34	9986	black scissors
+1	35	9985	upper blade scissors
+1	36	128083	eyeglasses
+1	37	128365	ringing bell
+1	38	128366	book
+1	39	128367	candle
+1	40	128383	black touchtone telephone
+1	41	9990	telephone location sign
+1	42	128386	back of envelope
+1	43	128387	stamped envelope
+1	44	128234	closed mailbox with lowered flag
+1	45	128235	closed mailbox with raised flag
+1	46	128236	open mailbox with raised flag
+1	47	128237	open mailbox with lowered flag
+1	48	128448	folder
+1	49	128449	open folder
+1	50	128462	document
+1	51	128463	page
+1	52	128464	pages
+1	53	128452	file cabinet
+1	54	9203	hourglass with flowing sand
+1	55	128430	wired keyboard
+1	56	128432	two button mouse
+1	57	128434	trackball
+1	58	128435	old personal computer
+1	59	128436	hard disk
+1	60	128427	white hard shell floppy disk
+1	61	128428	soft shell floppy disk
+1	62	9991	tape drive
+1	63	9997	writing hand
+1	64	128398	left writing hand
+1	65	9996	victory hand
+1	66	128399	turned ok hand sign
+1	67	128077	thumbs up sign
+1	68	128078	thumbs down sign
+1	69	9756	white left pointing index
+1	70	9758	white right pointing index
+1	71	9757	white up pointing index
+1	72	128407	white down pointing left hand index
+1	73	128400	raised hand with fingers splayed
+1	74	9786	white smiling face
+1	75	128528	neutral face
+1	76	9785	white frowning face
+1	77	128163	bomb
+1	78	128369	black skull and crossbones
+1	79	127987	waving white flag
+1	80	127985	white pennant
+1	81	9992	airplane
+1	82	9788	white sun with rays
+1	83	127778	black droplet
+1	84	10052	snowflake
+1	85	128326	white latin cross
+1	86	10014	shadowed white latin cross
+1	87	128328	celtic cross
+1	88	10016	maltese cross
+1	89	10017	star of david
+1	90	9770	star and crescent
+1	91	9775	yin yang
+1	92	128329	om symbol
+1	93	9784	wheel of dharma
+1	94	9800	aries
+1	95	9801	taurus
+1	96	9802	gemini
+1	97	9803	cancer
+1	98	9804	leo
+1	99	9805	virgo
+1	100	9806	libra
+1	101	9807	scorpius
+1	102	9808	sagittarius
+1	103	9809	capricorn
+1	104	9810	aquarius
+1	105	9811	pisces
+1	106	128624	script ligature et ornament
+1	107	128629	swash ampersand ornament
+1	108	9899	medium black circle
+1	109	128318	lower right shadowed white circle
+1	110	9724	black medium square
+1	111	128911	medium white square
+1	112	128912	bold white square
+1	113	10065	lower right shadowed white square
+1	114	10066	upper right shadowed white square
+1	115	128927	black medium small lozenge
+1	116	10731	black lozenge
+1	117	9670	black diamond
+1	118	10070	black diamond minus white x
+1	119	128921	black medium small diamond
+1	120	8999	x in a rectangle box
+1	121	11193	up arrowhead in a rectangle box
+1	122	8984	place of interest sign
+1	123	127989	rosette
+1	124	127990	black rosette
+1	125	128630	sans-serif heavy double turned comma quotation mark ornament
+1	126	128631	sans-serif heavy double comma quotation mark ornament
+1	128	127243	dingbat circled sans-serif digit zero
+1	129	10112	dingbat circled sans-serif digit one
+1	130	10113	dingbat circled sans-serif digit two
+1	131	10114	dingbat circled sans-serif digit three
+1	132	10115	dingbat circled sans-serif digit four
+1	133	10116	dingbat circled sans-serif digit five
+1	134	10117	dingbat circled sans-serif digit six
+1	135	10118	dingbat circled sans-serif digit seven
+1	136	10119	dingbat circled sans-serif digit eight
+1	137	10120	dingbat circled sans-serif digit nine
+1	138	10121	dingbat circled sans-serif number ten
+1	139	127244	dingbat negative circled sans-serif digit zero
+1	140	10122	dingbat negative circled sans-serif digit one
+1	141	10123	dingbat negative circled sans-serif digit two
+1	142	10124	dingbat negative circled sans-serif digit three
+1	143	10125	dingbat negative circled sans-serif digit four
+1	144	10126	dingbat negative circled sans-serif digit five
+1	145	10127	dingbat negative circled sans-serif digit six
+1	146	10128	dingbat negative circled sans-serif digit seven
+1	147	10129	dingbat negative circled sans-serif digit eight
+1	148	10130	dingbat negative circled sans-serif digit nine
+1	149	10131	dingbat negative circled sans-serif number ten
+1	150	128610	north east pointing bud
+1	151	128608	north west pointing bud
+1	152	128609	south west pointing bud
+1	153	128611	south east pointing bud
+1	154	128606	heavy north east pointing vine leaf
+1	155	128604	heavy north west pointing vine leaf
+1	156	128605	heavy south west pointing vine leaf
+1	157	128607	heavy south east pointing vine leaf
+1	158	8729	bullet operator
+1	159	8226	bullet
+1	160	11037	black very small square
+1	161	11096	heavy circle
+1	162	128902	bold white circle
+1	163	128904	very heavy white circle
+1	164	128906	white circle containing black small circle
+1	165	128907	round target
+1	166	128319	upper right shadowed white circle
+1	167	9642	black small square
+1	168	128910	light white square
+1	169	128961	medium three pointed black star
+1	170	128965	medium four pointed black star
+1	171	9733	black star
+1	172	128971	medium six pointed black star
+1	173	128975	heavy eight pointed black star
+1	174	128979	heavy twelve pointed black star
+1	175	128977	heavy eight pointed pinwheel star
+1	176	11216	square position indicator
+1	177	8982	position indicator
+1	178	11214	white four pointed cusp
+1	179	11215	rotated white four pointed cusp
+1	180	11217	uncertainty sign
+1	181	10026	circled white star
+1	182	10032	shadowed white star
+1	183	128336	clock face one oclock
+1	184	128337	clock face two oclock
+1	185	128338	clock face three oclock
+1	186	128339	clock face four oclock
+1	187	128340	clock face five oclock
+1	188	128341	clock face six oclock
+1	189	128342	clock face seven oclock
+1	190	128343	clock face eight oclock
+1	191	128344	clock face nine oclock
+1	192	128345	clock face ten oclock
+1	193	128346	clock face eleven oclock
+1	194	128347	clock face twelve oclock
+1	195	11184	ribbon arrow down left
+1	196	11185	ribbon arrow down right
+1	197	11186	ribbon arrow up left
+1	198	11187	ribbon arrow up right
+1	199	11188	ribbon arrow left up
+1	200	11189	ribbon arrow right up
+1	201	11190	ribbon arrow left down
+1	202	11191	ribbon arrow right down
+1	203	128618	solid quilt square ornament
+1	204	128619	solid quilt square ornament in black square
+1	205	128597	turned south west pointing leaf
+1	206	128596	turned north west pointing leaf
+1	207	128599	turned south east pointing leaf
+1	208	128598	turned north east pointing leaf
+1	209	128592	north west pointing leaf
+1	210	128593	south west pointing leaf
+1	211	128594	north east pointing leaf
+1	212	128595	south east pointing leaf
+1	213	9003	erase to the left
+1	214	8998	erase to the right
+1	215	11160	three-d top-lighted leftwards equilateral arrowhead
+1	216	11162	three-d top-lighted rightwards equilateral arrowhead
+1	217	11161	three-d right-lighted upwards equilateral arrowhead
+1	218	11163	three-d left-lighted downwards equilateral arrowhead
+1	219	11144	leftwards black circled white arrow
+1	220	11146	rightwards black circled white arrow
+1	221	11145	upwards black circled white arrow
+1	222	11147	downwards black circled white arrow
+1	223	129128	wide-headed leftwards barb arrow
+1	224	129130	wide-headed rightwards barb arrow
+1	225	129129	wide-headed upwards barb arrow
+1	226	129131	wide-headed downwards barb arrow
+1	227	129132	wide-headed north west barb arrow
+1	228	129133	wide-headed north east barb arrow
+1	229	129135	wide-headed south west barb arrow
+1	230	129134	wide-headed south east barb arrow
+1	231	129144	wide-headed leftwards heavy barb arrow
+1	232	129146	wide-headed rightwards heavy barb arrow
+1	233	129145	wide-headed upwards heavy barb arrow
+1	234	129147	wide-headed downwards heavy barb arrow
+1	235	129148	wide-headed north west heavy barb arrow
+1	236	129149	wide-headed north east heavy barb arrow
+1	237	129151	wide-headed south west heavy barb arrow
+1	238	129150	wide-headed south east heavy barb arrow
+1	239	8678	leftwards white arrow
+1	240	8680	rightwards white arrow
+1	241	8679	upwards white arrow
+1	242	8681	downwards white arrow
+1	243	11012	left right white arrow
+1	244	8691	up down white arrow
+1	245	11009	north west white arrow
+1	246	11008	north east white arrow
+1	247	11011	south west white arrow
+1	248	11010	south east white arrow
+1	249	129196	white arrow shaft width one
+1	250	129197	white arrow shaft width two thirds
+1	251	128502	ballot bold script x
+1	252	10003	check mark
+1	253	128503	ballot box with bold script x
+1	254	128505	ballot box with bold check
+2	33	128394	lower left ballpoint pen
+2	34	128395	lower left fountain pen
+2	35	128396	lower left paintbrush
+2	36	128397	lower left crayon
+2	37	9988	white scissors
+2	38	9984	black safety scissors
+2	39	128382	white touchtone telephone
+2	40	128381	right hand telephone receiver
+2	41	128453	empty note
+2	42	128454	empty note page
+2	43	128455	empty note pad
+2	44	128456	note
+2	45	128457	note page
+2	46	128458	note pad
+2	47	128459	empty document
+2	48	128460	empty page
+2	49	128461	empty pages
+2	50	128203	clipboard
+2	51	128465	wastebasket
+2	52	128468	desktop window
+2	53	128437	screen
+2	54	128438	printer icon
+2	55	128439	fax icon
+2	56	128440	optical disc icon
+2	57	128429	tape cartridge
+2	58	128431	one button mouse
+2	59	128433	three button mouse
+2	60	128402	reversed thumbs up sign
+2	61	128403	reversed thumbs down sign
+2	62	128408	sideways white left pointing index
+2	63	128409	sideways white right pointing index
+2	64	128410	sideways black left pointing index
+2	65	128411	sideways black right pointing index
+2	66	128072	white left pointing backhand index
+2	67	128073	white right pointing backhand index
+2	68	128412	black left pointing backhand index
+2	69	128413	black right pointing backhand index
+2	70	128414	sideways white up pointing index
+2	71	128415	sideways white down pointing index
+2	72	128416	sideways black up pointing index
+2	73	128417	sideways black down pointing index
+2	74	128070	white up pointing backhand index
+2	75	128071	white down pointing backhand index
+2	76	128418	black up pointing backhand index
+2	77	128419	black down pointing backhand index
+2	78	128401	reversed raised hand with fingers splayed
+2	79	128500	ballot script x
+2	80	128504	light check mark
+2	81	128501	ballot box with script x
+2	82	9745	ballot box with check
+2	83	11197	ballot box with light x
+2	84	9746	ballot box with x
+2	85	11198	circled x
+2	86	11199	circled bold x
+2	87	128711	prohibited sign
+2	88	10680	circled reverse solidus
+2	89	128625	heavy script ligature et ornament
+2	90	128628	heavy ampersand ornament
+2	91	128626	ligature open et ornament
+2	92	128627	heavy ligature open et ornament
+2	93	8253	interrobang
+2	94	128633	heavy interrobang ornament
+2	95	128634	sans-serif interrobang ornament
+2	96	128635	heavy sans-serif interrobang ornament
+2	97	128614	heavy north east pointing bud
+2	98	128612	heavy north west pointing bud
+2	99	128613	heavy south west pointing bud
+2	100	128615	heavy south east pointing bud
+2	101	128602	north east pointing vine leaf
+2	102	128600	north west pointing vine leaf
+2	103	128601	south west pointing vine leaf
+2	104	128603	south east pointing vine leaf
+2	105	9450	circled digit zero
+2	106	9312	circled digit one
+2	107	9313	circled digit two
+2	108	9314	circled digit three
+2	109	9315	circled digit four
+2	110	9316	circled digit five
+2	111	9317	circled digit six
+2	112	9318	circled digit seven
+2	113	9319	circled digit eight
+2	114	9320	circled digit nine
+2	115	9321	circled number ten
+2	116	9471	negative circled digit zero
+2	117	10102	dingbat negative circled digit one
+2	118	10103	dingbat negative circled digit two
+2	119	10104	dingbat negative circled digit three
+2	120	10105	dingbat negative circled digit four
+2	121	10106	dingbat negative circled digit five
+2	122	10107	dingbat negative circled digit six
+2	123	10108	dingbat negative circled digit seven
+2	124	10109	dingbat negative circled digit eight
+2	125	10110	dingbat negative circled digit nine
+2	126	10111	dingbat negative circled number ten
+2	128	9737	sun
+2	129	127765	full moon symbol
+2	130	9789	first quarter moon
+2	131	9790	last quarter moon
+2	132	11839	capitulum
+2	133	10013	latin cross
+2	134	128327	heavy latin cross
+2	135	128348	clock face one-thirty
+2	136	128349	clock face two-thirty
+2	137	128350	clock face three-thirty
+2	138	128351	clock face four-thirty
+2	139	128352	clock face five-thirty
+2	140	128353	clock face six-thirty
+2	141	128354	clock face seven-thirty
+2	142	128355	clock face eight-thirty
+2	143	128356	clock face nine-thirty
+2	144	128357	clock face ten-thirty
+2	145	128358	clock face eleven-thirty
+2	146	128359	clock face twelve-thirty
+2	147	128616	hollow quilt square ornament
+2	148	128617	hollow quilt square ornament in black square
+2	149	8901	dot operator
+2	150	128900	black slightly small circle
+2	151	10625	z notation spot
+2	152	9679	black circle
+2	153	9675	white circle
+2	154	128901	medium bold white circle
+2	155	128903	heavy white circle
+2	156	128905	extremely heavy white circle
+2	157	8857	circled dot operator
+2	158	10687	circled bullet
+2	159	128908	black tiny square
+2	160	128909	black slightly small square
+2	161	9726	black medium small square
+2	162	9632	black square
+2	163	9633	white square
+2	164	128913	heavy white square
+2	165	128914	very heavy white square
+2	166	128915	extremely heavy white square
+2	167	128916	white square containing black very small square
+2	168	9635	white square containing black small square
+2	169	128917	white square containing black medium square
+2	170	128918	square target
+2	171	128919	black tiny diamond
+2	172	128920	black very small diamond
+2	173	11049	black small diamond
+2	174	11045	black medium diamond
+2	175	9671	white diamond
+2	176	128922	white diamond containing black very small diamond
+2	177	9672	white diamond containing black small diamond
+2	178	128923	white diamond containing black medium diamond
+2	179	128924	diamond target
+2	180	128925	black tiny lozenge
+2	181	128926	black very small lozenge
+2	182	11050	black small lozenge
+2	183	11047	black medium lozenge
+2	184	9674	lozenge
+2	185	128928	white lozenge containing black small lozenge
+2	186	9686	left half black circle
+2	187	9687	right half black circle
+2	188	11210	top half black circle
+2	189	11211	bottom half black circle
+2	190	11200	black square centred
+2	191	11201	black diamond centred
+2	192	11039	black pentagon
+2	193	11202	turned black pentagon
+2	194	11043	horizontal black hexagon
+2	195	11042	black hexagon
+2	196	11203	horizontal black octagon
+2	197	11204	black octagon
+2	198	128929	thin greek cross
+2	199	128930	light greek cross
+2	200	128931	medium greek cross
+2	201	128932	bold greek cross
+2	202	128933	very bold greek cross
+2	203	128934	very heavy greek cross
+2	204	128935	extremely heavy greek cross
+2	205	128936	thin saltire
+2	206	128937	light saltire
+2	207	128938	medium saltire
+2	208	128939	bold saltire
+2	209	128940	heavy saltire
+2	210	128941	very heavy saltire
+2	211	128942	extremely heavy saltire
+2	212	128943	light five spoked asterisk
+2	213	128944	medium five spoked asterisk
+2	214	128945	bold five spoked asterisk
+2	215	128946	heavy five spoked asterisk
+2	216	128947	very heavy five spoked asterisk
+2	217	128948	extremely heavy five spoked asterisk
+2	218	128949	light six spoked asterisk
+2	219	128950	medium six spoked asterisk
+2	220	128951	bold six spoked asterisk
+2	221	128952	heavy six spoked asterisk
+2	222	128953	very heavy six spoked asterisk
+2	223	128954	extremely heavy six spoked asterisk
+2	224	128955	light eight spoked asterisk
+2	225	128956	medium eight spoked asterisk
+2	226	128957	bold eight spoked asterisk
+2	227	128958	heavy eight spoked asterisk
+2	228	128959	very heavy eight spoked asterisk
+2	229	128960	light three pointed black star
+2	230	128962	three pointed black star
+2	231	128964	light four pointed black star
+2	232	128966	four pointed black star
+2	233	128969	light five pointed black star
+2	234	128970	heavy five pointed black star
+2	235	10038	six pointed black star
+2	236	128972	heavy six pointed black star
+2	237	128974	medium eight pointed black star
+2	238	128976	very heavy eight pointed black star
+2	239	128978	light twelve pointed black star
+2	240	10041	twelve pointed black star
+2	241	128963	medium three pointed pinwheel star
+2	242	128967	medium four pointed pinwheel star
+2	243	10031	pinwheel star
+2	244	128973	six pointed pinwheel star
+2	245	128980	heavy twelve pointed pinwheel star
+2	246	11212	light four pointed black cusp
+2	247	11213	rotated light four pointed black cusp
+2	248	8251	reference mark
+2	249	8258	asterism
+3	33	11104	leftwards triangle-headed arrow
+3	34	11106	rightwards triangle-headed arrow
+3	35	11105	upwards triangle-headed arrow
+3	36	11107	downwards triangle-headed arrow
+3	37	11110	north west triangle-headed arrow
+3	38	11111	north east triangle-headed arrow
+3	39	11113	south west triangle-headed arrow
+3	40	11112	south east triangle-headed arrow
+3	41	11120	leftwards triangle-headed arrow to bar
+3	42	11122	rightwards triangle-headed arrow to bar
+3	43	11121	upwards triangle-headed arrow to bar
+3	44	11123	downwards triangle-headed arrow to bar
+3	45	11126	north west triangle-headed arrow to bar
+3	46	11128	south east triangle-headed arrow to bar
+3	47	11131	upwards triangle-headed arrow with double horizontal stroke
+3	48	11133	downwards triangle-headed arrow with double horizontal stroke
+3	49	11108	left right triangle-headed arrow
+3	50	11109	up down triangle-headed arrow
+3	51	11114	leftwards triangle-headed dashed arrow
+3	52	11116	rightwards triangle-headed dashed arrow
+3	53	11115	upwards triangle-headed dashed arrow
+3	54	11117	downwards triangle-headed dashed arrow
+3	55	11085	downwards triangle-headed zigzag arrow
+3	56	11168	downwards triangle-headed arrow with long tip leftwards
+3	57	11169	downwards triangle-headed arrow with long tip rightwards
+3	58	11170	upwards triangle-headed arrow with long tip leftwards
+3	59	11171	upwards triangle-headed arrow with long tip rightwards
+3	60	11172	leftwards triangle-headed arrow with long tip upwards
+3	61	11173	rightwards triangle-headed arrow with long tip upwards
+3	62	11174	leftwards triangle-headed arrow with long tip downwards
+3	63	11175	rightwards triangle-headed arrow with long tip downwards
+3	64	11152	return left
+3	65	11153	return right
+3	66	11154	newline left
+3	67	11155	newline right
+3	68	11136	leftwards triangle-headed arrow over rightwards triangle-headed arrow
+3	69	11139	downwards triangle-headed arrow leftwards of upwards triangle-headed arrow
+3	70	11134	horizontal tab key
+3	71	11135	vertical tab key
+3	72	11140	leftwards triangle-headed paired arrows
+3	73	11142	rightwards triangle-headed paired arrows
+3	74	11141	upwards triangle-headed paired arrows
+3	75	11143	downwards triangle-headed paired arrows
+3	76	11151	anticlockwise triangle-headed top u-shaped arrow
+3	77	11149	anticlockwise triangle-headed bottom u-shaped arrow
+3	78	11150	anticlockwise triangle-headed left u-shaped arrow
+3	79	11148	anticlockwise triangle-headed right u-shaped arrow
+3	80	11118	clockwise triangle-headed open circle arrow
+3	81	11119	anticlockwise triangle-headed open circle arrow
+3	82	9099	broken circle with northwest arrow
+3	83	8996	up arrowhead between two horizontal bars
+3	84	8963	up arrowhead
+3	85	8997	option key
+3	86	9251	open box
+3	87	9085	shouldered open box
+3	88	8682	upwards white arrow from bar
+3	89	11192	upwards white arrow from bar with horizontal bar
+3	90	129184	leftwards bottom-shaded white arrow
+3	91	129185	rightwards bottom shaded white arrow
+3	92	129186	leftwards top shaded white arrow
+3	93	129187	rightwards top shaded white arrow
+3	94	129188	leftwards left-shaded white arrow
+3	95	129189	rightwards right-shaded white arrow
+3	96	129190	leftwards right-shaded white arrow
+3	97	129191	rightwards left-shaded white arrow
+3	98	129192	leftwards back-tilted shadowed white arrow
+3	99	129193	rightwards back-tilted shadowed white arrow
+3	100	129194	leftwards front-tilted shadowed white arrow
+3	101	129195	rightwards front-tilted shadowed white arrow
+3	102	129104	leftwards sans-serif arrow
+3	103	129106	rightwards sans-serif arrow
+3	104	129105	upwards sans-serif arrow
+3	105	129107	downwards sans-serif arrow
+3	106	129108	north west sans-serif arrow
+3	107	129109	north east sans-serif arrow
+3	108	129111	south west sans-serif arrow
+3	109	129110	south east sans-serif arrow
+3	110	129112	left right sans-serif arrow
+3	111	129113	up down sans-serif arrow
+3	112	9650	black up-pointing triangle
+3	113	9660	black down-pointing triangle
+3	114	9651	white up-pointing triangle
+3	115	9661	white down-pointing triangle
+3	116	9664	black left-pointing triangle
+3	117	9654	black right-pointing triangle
+3	118	9665	white left-pointing triangle
+3	119	9655	white right-pointing triangle
+3	120	9699	black lower left triangle
+3	121	9698	black lower right triangle
+3	122	9700	black upper left triangle
+3	123	9701	black upper right triangle
+3	124	128896	black left-pointing isosceles right triangle
+3	125	128898	black right-pointing isosceles right triangle
+3	126	128897	black up-pointing isosceles right triangle
+3	128	128899	black down-pointing isosceles right triangle
+3	129	11205	black medium up-pointing triangle centred
+3	130	11206	black medium down-pointing triangle centred
+3	131	11207	black medium left-pointing triangle centred
+3	132	11208	black medium right-pointing triangle centred
+3	133	11164	black leftwards equilateral arrowhead
+3	134	11166	black rightwards equilateral arrowhead
+3	135	11165	black upwards equilateral arrowhead
+3	136	11167	black downwards equilateral arrowhead
+3	137	129040	leftwards arrow with small equilateral arrowhead
+3	138	129042	rightwards arrow with small equilateral arrowhead
+3	139	129041	upwards arrow with small equilateral arrowhead
+3	140	129043	downwards arrow with small equilateral arrowhead
+3	141	129044	leftwards arrow with equilateral arrowhead
+3	142	129046	rightwards arrow with equilateral arrowhead
+3	143	129045	upwards arrow with equilateral arrowhead
+3	144	129047	downwards arrow with equilateral arrowhead
+3	145	129048	heavy leftwards arrow with equilateral arrowhead
+3	146	129050	heavy rightwards arrow with equilateral arrowhead
+3	147	129049	heavy upwards arrow with equilateral arrowhead
+3	148	129051	heavy downwards arrow with equilateral arrowhead
+3	149	129052	heavy leftwards arrow with large equilateral arrowhead
+3	150	129054	heavy rightwards arrow with large equilateral arrowhead
+3	151	129053	heavy upwards arrow with large equilateral arrowhead
+3	152	129055	heavy downwards arrow with large equilateral arrowhead
+3	153	129024	leftwards arrow with small triangle arrowhead
+3	154	129026	rightwards arrow with small triangle arrowhead
+3	155	129025	upwards arrow with small triangle arrowhead
+3	156	129027	downwards arrow with small triangle arrowhead
+3	157	129028	leftwards arrow with medium triangle arrowhead
+3	158	129030	rightwards arrow with medium triangle arrowhead
+3	159	129029	upwards arrow with medium triangle arrowhead
+3	160	129031	downwards arrow with medium triangle arrowhead
+3	161	129032	leftwards arrow with large triangle arrowhead
+3	162	129034	rightwards arrow with large triangle arrowhead
+3	163	129033	upwards arrow with large triangle arrowhead
+3	164	129035	downwards arrow with large triangle arrowhead
+3	165	129056	leftwards triangle-headed arrow with narrow shaft
+3	166	129058	rightwards triangle-headed arrow with narrow shaft
+3	167	129060	leftwards triangle-headed arrow with medium shaft
+3	168	129062	rightwards triangle-headed arrow with medium shaft
+3	169	129064	leftwards triangle-headed arrow with bold shaft
+3	170	129066	rightwards triangle-headed arrow with bold shaft
+3	171	129068	leftwards triangle-headed arrow with heavy shaft
+3	172	129180	heavy arrow shaft width one
+3	173	129181	heavy arrow shaft width two thirds
+3	174	129182	heavy arrow shaft width one half
+3	175	129183	heavy arrow shaft width one third
+3	176	129070	rightwards triangle-headed arrow with heavy shaft
+3	177	129072	leftwards triangle-headed arrow with very heavy shaft
+3	178	129074	rightwards triangle-headed arrow with very heavy shaft
+3	179	129076	leftwards finger-post arrow
+3	180	129078	rightwards finger-post arrow
+3	181	129080	leftwards squared arrow
+3	182	129082	rightwards squared arrow
+3	183	129081	upwards squared arrow
+3	184	129083	downwards squared arrow
+3	185	129176	leftwards arrow with notched tail
+3	186	129178	rightwards arrow with notched tail
+3	187	129177	upwards arrow with notched tail
+3	188	129179	downwards arrow with notched tail
+3	189	129084	leftwards compressed arrow
+3	190	129086	rightwards compressed arrow
+3	191	129085	upwards compressed arrow
+3	192	129087	downwards compressed arrow
+3	193	129088	leftwards heavy compressed arrow
+3	194	129090	rightwards heavy compressed arrow
+3	195	129089	upwards heavy compressed arrow
+3	196	129091	downwards heavy compressed arrow
+3	197	129092	leftwards heavy arrow
+3	198	129094	rightwards heavy arrow
+3	199	129093	upwards heavy arrow
+3	200	129095	downwards heavy arrow
+3	201	11176	black curved downwards and leftwards arrow
+3	202	11177	black curved downwards and rightwards arrow
+3	203	11178	black curved upwards and leftwards arrow
+3	204	11179	black curved upwards and rightwards arrow
+3	205	11180	black curved leftwards and upwards arrow
+3	206	11181	black curved rightwards and upwards arrow
+3	207	11182	black curved leftwards and downwards arrow
+3	208	11183	black curved rightwards and downwards arrow
+3	209	129120	wide-headed leftwards light barb arrow
+3	210	129122	wide-headed rightwards light barb arrow
+3	211	129121	wide-headed upwards light barb arrow
+3	212	129123	wide-headed downwards light barb arrow
+3	213	129124	wide-headed north west light barb arrow
+3	214	129125	wide-headed north east light barb arrow
+3	215	129127	wide-headed south west light barb arrow
+3	216	129126	wide-headed south east light barb arrow
+3	217	129136	wide-headed leftwards medium barb arrow
+3	218	129138	wide-headed rightwards medium barb arrow
+3	219	129137	wide-headed upwards medium barb arrow
+3	220	129139	wide-headed downwards medium barb arrow
+3	221	129140	wide-headed north west medium barb arrow
+3	222	129141	wide-headed north east medium barb arrow
+3	223	129143	wide-headed south west medium barb arrow
+3	224	129142	wide-headed south east medium barb arrow
+3	225	129152	wide-headed leftwards very heavy barb arrow
+3	226	129154	wide-headed rightwards very heavy barb arrow
+3	227	129153	wide-headed upwards very heavy barb arrow
+3	228	129155	wide-headed downwards very heavy barb arrow
+3	229	129156	wide-headed north west very heavy barb arrow
+3	230	129157	wide-headed north east very heavy barb arrow
+3	231	129159	wide-headed south west very heavy barb arrow
+3	232	129158	wide-headed south east very heavy barb arrow
+3	233	129168	leftwards triangle arrowhead
+3	234	129170	rightwards triangle arrowhead
+3	235	129169	upwards triangle arrowhead
+3	236	129171	downwards triangle arrowhead
+3	237	129172	leftwards white arrow within triangle arrowhead
+3	238	129174	rightwards white arrow within triangle arrowhead
+3	239	129173	upwards white arrow within triangle arrowhead
+3	240	129175	downwards white arrow within triangle arrowhead

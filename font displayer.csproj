@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>font_displayer</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <Version>1.7.0</Version>
+    <ApplicationIcon>Assets\FontFinder.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\FontFinder.ico" />
+    <EmbeddedResource Include="SymbolMappings.tsv" />
+    <EmbeddedResource Include="UnicodeSymbols.tsv" />
+  </ItemGroup>
+</Project>
