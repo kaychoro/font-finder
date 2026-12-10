@@ -4,7 +4,7 @@ Font Finder is a fast native Windows app for browsing installed fonts. Preview a
 
 Download the latest Windows installer from the [releases page](https://github.com/kaychoro/font-finder/releases). The installer is currently unsigned, so Windows may display a warning. It runs on 64-bit Windows and includes the .NET runtime. Newer versions upgrade earlier installs.
 
-Favorites, categories, preview text, and preview size are stored locally in `%LOCALAPPDATA%\FontFinder\settings.json`. Restart Font Finder after installing or removing fonts.
+Favorites, categories, preview text, preview size, and sort order are stored locally in `%LOCALAPPDATA%\FontFinder\settings.json`. Use Refresh, F5, or Ctrl+R after installing or removing fonts. Right-click a font to hide it; check Hidden to show and unhide it again. At startup, Font Finder checks GitHub for the latest release; you can skip a release or be reminded the next time you start the app.
 
 ## Symbol Finder
 

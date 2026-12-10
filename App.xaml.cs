@@ -11,6 +11,14 @@ public partial class App : Application
         EventManager.RegisterClassHandler(typeof(TextBox), UIElement.PreviewMouseLeftButtonDownEvent,
             new MouseButtonEventHandler(SelectAllOnTripleClick), true);
         base.OnStartup(e);
+        if (e.Args.Contains(FontRefresh.HelperArgument))
+        {
+            try { FontRefresh.RunHelper(); Shutdown(0); }
+            catch (Exception ex) { Console.Error.WriteLine(ex); Shutdown(1); }
+            return;
+        }
+        MainWindow = new MainWindow();
+        MainWindow.Show();
     }
 
     private static void SelectAllOnTripleClick(object sender, MouseButtonEventArgs e)
